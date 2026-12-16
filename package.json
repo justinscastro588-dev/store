@@ -1,0 +1,8 @@
+{
+  "name":"glimmer-tree-storefront",
+  "version":"1.0.0",
+  "private":true,
+  "description":"Glimmer Tree single-product storefront with cart, bundles and sandbox checkout",
+  "scripts":{"start":"node server.js","dev":"node --watch server.js"},
+  "dependencies":{"express":"^4.21.2"}
+}
